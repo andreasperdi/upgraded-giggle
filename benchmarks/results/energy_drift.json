@@ -1,0 +1,42 @@
+{
+  "machine": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "duration_s": 2000.0,
+  "runs": {
+    "rk4 h=0.01": {
+      "max_error_first_quarter": 0.0026985153222355333,
+      "max_error_last_quarter": 0.01045304520251969
+    },
+    "midpoint h=0.01": {
+      "max_error_first_quarter": 0.0039840630371672505,
+      "max_error_last_quarter": 0.004208451558104032
+    },
+    "semi_implicit h=0.01": {
+      "max_error_first_quarter": 0.9507586209546076,
+      "max_error_last_quarter": 0.9605543898313206
+    },
+    "euler h=0.01": {
+      "max_error_first_quarter": 2.5929209690265305,
+      "max_error_last_quarter": 2.5927539871351475
+    },
+    "rk4 h=0.0025": {
+      "max_error_first_quarter": 2.7441254243533318e-06,
+      "max_error_last_quarter": 1.0408944371599925e-05
+    },
+    "midpoint h=0.0025": {
+      "max_error_first_quarter": 0.0002640517655625903,
+      "max_error_last_quarter": 0.00025479116485875456
+    },
+    "semi_implicit h=0.0025": {
+      "max_error_first_quarter": 0.7558482301334911,
+      "max_error_last_quarter": 0.9181374735738695
+    },
+    "euler h=0.0025": {
+      "max_error_first_quarter": 4.347342924262568,
+      "max_error_last_quarter": 6.124114139256279
+    }
+  }
+}

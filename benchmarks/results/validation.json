@@ -1,0 +1,24 @@
+{
+  "machine": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "versions": {
+    "mujoco": "4.2.0",
+    "pinocchio": "4.1.0"
+  },
+  "checks": {
+    "pendulum_angle_error_rad": 1.0563643293437508e-09,
+    "double_pendulum_relative_error": 4.322333082217976e-15,
+    "top_tilt_drift_rad": 0.0,
+    "rebound_speed_relative_error": 2.50556605463359e-08,
+    "pinocchio_relative_difference": 1.3306976754840582e-14,
+    "mujoco_relative_difference": 7.445245141878459e-13,
+    "numpy_vs_cpp_relative_difference": 1.2073853649814021e-15,
+    "vertical_momentum_relative_drift": {
+      "midpoint": 9.992007221626409e-16,
+      "rk4": 3.239339447791423e-07
+    }
+  }
+}
