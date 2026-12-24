@@ -1,0 +1,9 @@
+{
+  "step_s": 0.0005,
+  "duration_s": 8.0,
+  "mean_normal_force_while_wiping_N": 6.068797180539321,
+  "peak_normal_force_N": 14.637142720130958,
+  "energy_dissipated_by_contact_J": 3.4717805979400986,
+  "stored_energy_range_J": 8.422494067764163,
+  "largest_energy_audit_residual_J": 6.64883081480383e-07
+}
