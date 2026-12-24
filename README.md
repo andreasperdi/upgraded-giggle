@@ -129,10 +129,6 @@ python examples/wipe_table.py      # writes the GIF
 | `src/rigidarm/analytic.py` | Exact solutions, independent of the simulator |
 | `tests/`, `benchmarks/`, `examples/` | Tests, measurements, demo |
 
-## AI assistance
-
-This project was built with AI assistance. Claude (Anthropic) wrote the initial code, tests and documentation from Andreas's brief, and those commits are marked with a co-author line. The checks above are there so that nobody has to take the code on trust, whoever wrote it.
-
 ## Credits
 
 No source code was copied from other projects. The algorithms come from the literature, mainly Featherstone's *Rigid Body Dynamics Algorithms*, and are listed in the [references](docs/theory.md#10-references). The project uses NumPy, SciPy, Matplotlib, Pillow, pybind11 and scikit-build-core, with MuJoCo and Pinocchio for validation only.
