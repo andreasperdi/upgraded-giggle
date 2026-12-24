@@ -47,8 +47,8 @@ hold = (q, np.zeros(6), np.zeros(6))
 controller = ra.computed_torque(arm, lambda t: hold, frequency=10.0)
 path = ra.simulate(arm, q + 0.1, np.zeros(6), h=1e-3, steps=1000, torque=controller)
 
-print(path.q[-1] - q)           # remaining joint error, rad
-print(path.energy(arm)[-1])     # kinetic and potential energy, J
+print(path.q[-1] - q)  # remaining joint error, rad
+print(path.energy(arm)[-1])  # kinetic and potential energy, J
 ```
 
 ## Results
@@ -131,7 +131,7 @@ python examples/wipe_table.py      # writes the GIF
 
 ## AI assistance
 
-This project was built with AI assistance. Claude (Anthropic) wrote most of the code, tests and documentation from Andreas's brief, and its commits are marked with a co-author line. The checks above are there so that nobody has to take the code on trust, whoever wrote it.
+This project was built with AI assistance. Claude (Anthropic) wrote the initial code, tests and documentation from Andreas's brief, and those commits are marked with a co-author line. The checks above are there so that nobody has to take the code on trust, whoever wrote it.
 
 ## Credits
 
